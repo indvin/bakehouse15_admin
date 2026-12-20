@@ -1,0 +1,360 @@
+{
+ "sizes": [
+  {
+   "label": "½ kg",
+   "key": "half"
+  },
+  {
+   "label": "1 kg",
+   "key": "full"
+  }
+ ],
+ "sections": [
+  {
+   "key": "cakes",
+   "title": "Classic Cakes"
+  },
+  {
+   "key": "premium",
+   "title": "Premium Cakes"
+  },
+  {
+   "key": "special-occasions",
+   "title": "Special Occasion & Custom Cakes"
+  },
+  {
+   "key": "veg-pizzas",
+   "title": "Veg Pizzas"
+  },
+  {
+   "key": "non-veg-pizzas",
+   "title": "Non-Veg Pizzas"
+  },
+  {
+   "key": "milkshakes",
+   "title": "Thick Milkshakes"
+  },
+  {
+   "key": "tea-time",
+   "title": "Tea Time Bakes"
+  },
+  {
+   "key": "jar-cakes",
+   "title": "Jar Cakes"
+  },
+  {
+   "key": "donuts",
+   "title": "Donuts & Brownies"
+  },
+  {
+   "key": "cupcakes",
+   "title": "Cupcakes"
+  }
+ ],
+ "items": [
+  {
+   "id": "vanilla",
+   "name": "Vanilla Cake",
+   "cat": "cakes",
+   "price": 600,
+   "half": 350
+  },
+  {
+   "id": "pineapple",
+   "name": "Pineapple Cake",
+   "cat": "cakes",
+   "price": 700,
+   "half": 400
+  },
+  {
+   "id": "chocolate",
+   "name": "Chocolate Cake",
+   "cat": "cakes",
+   "price": 700,
+   "half": 450
+  },
+  {
+   "id": "butterscotch",
+   "name": "Butterscotch Cake",
+   "cat": "cakes",
+   "price": 750,
+   "half": 450
+  },
+  {
+   "id": "black-forest",
+   "name": "Black Forest Cake",
+   "cat": "cakes",
+   "price": 750,
+   "half": 450
+  },
+  {
+   "id": "white-forest",
+   "name": "White Forest Cake",
+   "cat": "cakes",
+   "price": 750,
+   "half": 450
+  },
+  {
+   "id": "choco-vanilla",
+   "name": "Choco Vanilla Cake",
+   "cat": "cakes",
+   "price": 750,
+   "half": 450
+  },
+  {
+   "id": "choc-oreo",
+   "name": "Chocolate Oreo Cake",
+   "cat": "cakes",
+   "price": 850,
+   "half": 500
+  },
+  {
+   "id": "strawberry",
+   "name": "Strawberry Cake",
+   "cat": "cakes",
+   "price": 850,
+   "half": 500
+  },
+  {
+   "id": "blueberry",
+   "name": "Blueberry Cake",
+   "cat": "cakes",
+   "price": 900,
+   "half": 550
+  },
+  {
+   "id": "premium-nut-bubble",
+   "name": "Nut Bubble Cake",
+   "cat": "premium",
+   "price": 1000,
+   "half": 550
+  },
+  {
+   "id": "premium-choc-truffle",
+   "name": "Chocolate Truffle Cake",
+   "cat": "premium",
+   "price": 1000,
+   "half": 550
+  },
+  {
+   "id": "premium-red-velvet",
+   "name": "Red Velvet Cake",
+   "cat": "premium",
+   "price": 1000,
+   "half": 550
+  },
+  {
+   "id": "premium-choc-overload",
+   "name": "Chocolate Overload Cake",
+   "cat": "premium",
+   "price": 1000,
+   "half": 550
+  },
+  {
+   "id": "premium-nutella",
+   "name": "Nutella Cake",
+   "cat": "premium",
+   "price": 1100,
+   "half": 550
+  },
+  {
+   "id": "premium-choc-mousse",
+   "name": "Chocolate Mousse Cake",
+   "cat": "premium",
+   "price": 1100,
+   "half": 550
+  },
+  {
+   "id": "premium-almond-truffle",
+   "name": "Chocolate Almond Truffle Cake",
+   "cat": "premium",
+   "price": 1200,
+   "half": 600
+  },
+  {
+   "id": "premium-lotus-biscoff",
+   "name": "Lotus Biscoff Cake",
+   "cat": "premium",
+   "price": 1200,
+   "half": 650
+  },
+  {
+   "id": "queen-margherita",
+   "name": "Queen Margherita Pizza",
+   "cat": "veg-pizzas",
+   "price": 350
+  },
+  {
+   "id": "american-corn",
+   "name": "American Corn Pizza",
+   "cat": "veg-pizzas",
+   "price": 300
+  },
+  {
+   "id": "double-cheese",
+   "name": "Double Cheese Margherita",
+   "cat": "veg-pizzas",
+   "price": 400
+  },
+  {
+   "id": "feta-spinach",
+   "name": "Feta and Spinach Pizza",
+   "cat": "veg-pizzas",
+   "price": 350
+  },
+  {
+   "id": "farm-house",
+   "name": "Farm House",
+   "cat": "veg-pizzas",
+   "price": 350
+  },
+  {
+   "id": "feta-onion",
+   "name": "Feta and Caramelised Onion",
+   "cat": "veg-pizzas",
+   "price": 350
+  },
+  {
+   "id": "paneer-tikka",
+   "name": "Paneer Tikka Pizza",
+   "cat": "veg-pizzas",
+   "price": 350
+  },
+  {
+   "id": "chicken-pizza",
+   "name": "Chicken Pizza",
+   "cat": "non-veg-pizzas",
+   "price": 350
+  },
+  {
+   "id": "tandoori-chicken",
+   "name": "Tandoori Chicken Pizza",
+   "cat": "non-veg-pizzas",
+   "price": 400
+  },
+  {
+   "id": "banana-shake",
+   "name": "Banana Milkshake",
+   "cat": "milkshakes",
+   "price": 120
+  },
+  {
+   "id": "mango-shake",
+   "name": "Mango Milkshake",
+   "cat": "milkshakes",
+   "price": 120
+  },
+  {
+   "id": "strawberry-shake",
+   "name": "Strawberry Milkshake",
+   "cat": "milkshakes",
+   "price": 140
+  },
+  {
+   "id": "chocolate-shake",
+   "name": "Chocolate Milkshake",
+   "cat": "milkshakes",
+   "price": 120
+  },
+  {
+   "id": "oreo-shake",
+   "name": "Oreo Milkshake",
+   "cat": "milkshakes",
+   "price": 120
+  },
+  {
+   "id": "rava-cake",
+   "name": "Rava Cake",
+   "cat": "tea-time",
+   "price": 150
+  },
+  {
+   "id": "tea-brownie",
+   "name": "Brownie",
+   "cat": "tea-time",
+   "price": 40
+  },
+  {
+   "id": "butter-cookies",
+   "name": "Butter Cookies",
+   "cat": "tea-time",
+   "price": 40
+  },
+  {
+   "id": "kova-cake",
+   "name": "Kova/Mava Cake",
+   "cat": "tea-time",
+   "price": 150
+  },
+  {
+   "id": "blueberry-jar",
+   "name": "Blueberry Jar Cake",
+   "cat": "jar-cakes",
+   "price": 120
+  },
+  {
+   "id": "mango-jar",
+   "name": "Mango Jar Cake",
+   "cat": "jar-cakes",
+   "price": 100
+  },
+  {
+   "id": "chocolate-jar",
+   "name": "Chocolate Jar Cake",
+   "cat": "jar-cakes",
+   "price": 100
+  },
+  {
+   "id": "brownie-1pc",
+   "name": "Brownie (1 pc)",
+   "cat": "donuts",
+   "price": 40,
+   "unit": "1 pc"
+  },
+  {
+   "id": "choc-donut",
+   "name": "Chocolate Donut",
+   "cat": "donuts",
+   "price": 70
+  },
+  {
+   "id": "berliner",
+   "name": "Berliner",
+   "cat": "donuts",
+   "price": 50
+  },
+  {
+   "id": "vanilla-cupcake",
+   "name": "Vanilla Cupcake",
+   "cat": "cupcakes",
+   "price": 35
+  },
+  {
+   "id": "chocolate-cupcake",
+   "name": "Chocolate Cupcake",
+   "cat": "cupcakes",
+   "price": 35
+  },
+  {
+   "id": "special-birthday-cake",
+   "name": "Birthday Celebration Cake",
+   "cat": "special-occasions",
+   "price": 1150,
+   "half": 650
+  },
+  {
+   "id": "special-anniversary-cake",
+   "name": "Anniversary Tier / Heart Cake",
+   "cat": "special-occasions",
+   "price": 1250,
+   "half": 700
+  },
+  {
+   "id": "special-occasion-custom",
+   "name": "Custom Occasion Cake",
+   "cat": "special-occasions",
+   "price": 1300,
+   "half": 750
+  }
+ ]
+}
